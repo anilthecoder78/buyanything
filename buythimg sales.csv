@@ -1,0 +1,501 @@
+﻿orderid,orderdate,customerid,customername,customeremail,country,productid,product_category,product_name,quantity,unit_price,sales_region
+1001,2024-11-20,C001,Vikas,vikas1@gmail.com,India,P122,Home,Washing Machine,3,43810,West
+1002,2024-01-16,C002,Anil,anil2@gmail.com,India,P123,Home,Washing Machine,3,29181,West
+1003,2024-09-18,C003,Karan,karan3@gmail.com,India,P151,Fashion,Jacket,3,4894,East
+1004,2024-09-30,C004,Sneha,sneha4@gmail.com,India,P155,Electronics,Smartphone,5,9780,North
+1005,2024-10-22,C005,Vikas,vikas5@gmail.com,India,P131,Fashion,Jeans,2,48325,North
+1006,2024-07-18,C006,Amit,amit6@gmail.com,India,P172,Electronics,Smartphone,3,41472,West
+1007,2024-05-08,C007,Amit,amit7@gmail.com,India,P116,Home,Refrigerator,1,45408,North
+1008,2024-03-30,C008,Sneha,sneha8@gmail.com,India,P167,Electronics,Laptop,1,17086,East
+1009,2024-04-25,C009,Rohit,rohit9@gmail.com,India,P133,Home,Washing Machine,3,59848,West
+1010,2024-07-21,C010,Rohit,rohit10@gmail.com,India,P128,Electronics,Laptop,1,3851,South
+1011,2024-05-05,C011,Neha,neha11@gmail.com,India,P188,Home,Refrigerator,2,27431,West
+1012,2024-07-01,C012,Rahul,rahul12@gmail.com,India,P119,Electronics,Tablet,1,37892,North
+1013,2024-02-01,C013,Rahul,rahul13@gmail.com,India,P162,Fashion,T-shirt,2,47040,South
+1014,2024-02-04,C014,Anil,anil14@gmail.com,India,P142,Home,Refrigerator,1,28167,South
+1015,2024-02-06,C015,Sneha,sneha15@gmail.com,India,P151,Electronics,Headphones,5,43194,North
+1016,2024-01-30,C016,Karan,karan16@gmail.com,India,P180,Fashion,Jeans,4,3353,North
+1017,2024-06-08,C017,Amit,amit17@gmail.com,India,P194,Home,Washing Machine,1,5869,North
+1018,2024-04-16,C018,Rohit,rohit18@gmail.com,India,P186,Fashion,Jacket,3,35411,South
+1019,2024-11-03,C019,Simran,simran19@gmail.com,India,P140,Electronics,Tablet,5,34395,South
+1020,2024-01-03,C020,Neha,neha20@gmail.com,India,P109,Fashion,T-shirt,2,25927,West
+1021,2024-01-18,C021,Vikas,vikas21@gmail.com,India,P101,Fashion,Jacket,2,28289,South
+1022,2024-07-16,C022,Karan,karan22@gmail.com,India,P185,Electronics,Headphones,2,28434,North
+1023,2024-11-12,C023,Anil,anil23@gmail.com,India,P110,Home,Refrigerator,4,32341,West
+1024,2024-11-05,C024,Amit,amit24@gmail.com,India,P168,Home,Washing Machine,5,30343,East
+1025,2024-04-03,C025,Rohit,rohit25@gmail.com,India,P113,Electronics,Tablet,4,26490,North
+1026,2024-04-24,C026,Neha,neha26@gmail.com,India,P171,Fashion,Jacket,4,53005,South
+1027,2024-10-04,C027,Neha,neha27@gmail.com,India,P155,Electronics,Tablet,1,28561,West
+1028,2024-09-13,C028,Anil,anil28@gmail.com,India,P184,Home,Washing Machine,5,29480,North
+1029,2024-09-16,C029,Simran,simran29@gmail.com,India,P167,Electronics,Laptop,2,18457,West
+1030,2024-10-06,C030,Simran,simran30@gmail.com,India,P113,Electronics,Laptop,5,35312,West
+1031,2024-09-06,C031,Vikas,vikas31@gmail.com,India,P105,Electronics,Tablet,5,34578,South
+1032,2024-10-01,C032,Sneha,sneha32@gmail.com,India,P159,Electronics,Smartphone,3,52934,North
+1033,2024-12-01,C033,Simran,simran33@gmail.com,India,P173,Electronics,Headphones,2,6049,West
+1034,2024-07-23,C034,Rahul,rahul34@gmail.com,India,P127,Fashion,Jeans,5,42948,South
+1035,2024-05-13,C035,Rahul,rahul35@gmail.com,India,P173,Home,Microwave,2,18368,South
+1036,2024-06-29,C036,Simran,simran36@gmail.com,India,P188,Home,Microwave,2,37444,North
+1037,2024-06-22,C037,Sneha,sneha37@gmail.com,India,P116,Fashion,T-shirt,1,15176,North
+1038,2024-03-23,C038,Sneha,sneha38@gmail.com,India,P145,Fashion,Jeans,2,26064,West
+1039,2024-11-13,C039,Rohit,rohit39@gmail.com,India,P142,Home,Refrigerator,1,32094,North
+1040,2024-12-28,C040,Karan,karan40@gmail.com,India,P169,Fashion,Jeans,4,29643,North
+1041,2024-02-13,C041,Sneha,sneha41@gmail.com,India,P120,Home,Washing Machine,2,1690,South
+1042,2024-12-31,C042,Simran,simran42@gmail.com,India,P133,Fashion,Jacket,3,52285,North
+1043,2024-09-27,C043,Anil,anil43@gmail.com,India,P108,Electronics,Laptop,3,44640,North
+1044,2024-09-04,C044,Amit,amit44@gmail.com,India,P165,Home,Refrigerator,1,16940,West
+1045,2024-04-09,C045,Simran,simran45@gmail.com,India,P112,Home,Refrigerator,2,3232,East
+1046,2024-08-15,C046,Rahul,rahul46@gmail.com,India,P106,Home,Refrigerator,3,40462,West
+1047,2024-07-03,C047,Amit,amit47@gmail.com,India,P164,Electronics,Headphones,5,7020,West
+1048,2024-10-26,C048,Pooja,pooja48@gmail.com,India,P195,Electronics,Tablet,1,48265,West
+1049,2024-01-16,C049,Anil,anil49@gmail.com,India,P124,Home,Washing Machine,5,22781,West
+1050,2024-10-04,C050,Rahul,rahul50@gmail.com,India,P107,Fashion,T-shirt,3,51431,West
+1051,2024-06-01,C051,Karan,karan51@gmail.com,India,P160,Electronics,Smartphone,2,19631,South
+1052,2024-12-29,C052,Vikas,vikas52@gmail.com,India,P187,Electronics,Smartphone,5,5243,South
+1053,2024-02-21,C053,Anil,anil53@gmail.com,India,P151,Home,Washing Machine,2,50685,West
+1054,2024-01-18,C054,Pooja,pooja54@gmail.com,India,P155,Home,Microwave,1,3836,West
+1055,2024-11-03,C055,Vikas,vikas55@gmail.com,India,P100,Fashion,Jeans,2,24002,South
+1056,2024-01-26,C056,Amit,amit56@gmail.com,India,P123,Fashion,Jacket,3,41724,West
+1057,2024-07-24,C057,Rahul,rahul57@gmail.com,India,P157,Fashion,Jeans,2,23170,West
+1058,2024-03-03,C058,Pooja,pooja58@gmail.com,India,P122,Electronics,Smartphone,3,18034,East
+1059,2024-07-27,C059,Sneha,sneha59@gmail.com,India,P127,Fashion,T-shirt,4,34218,South
+1060,2024-07-26,C060,Neha,neha60@gmail.com,India,P148,Home,Washing Machine,4,24254,North
+1061,2024-01-04,C061,Rohit,rohit61@gmail.com,India,P118,Electronics,Laptop,4,50000,South
+1062,2024-10-31,C062,Simran,simran62@gmail.com,India,P140,Electronics,Smartphone,4,32546,North
+1063,2024-09-23,C063,Simran,simran63@gmail.com,India,P135,Fashion,T-shirt,1,2076,West
+1064,2024-06-03,C064,Neha,neha64@gmail.com,India,P163,Electronics,Laptop,2,4675,North
+1065,2024-12-04,C065,Rahul,rahul65@gmail.com,India,P199,Fashion,Jacket,4,21820,West
+1066,2024-09-12,C066,Pooja,pooja66@gmail.com,India,P104,Fashion,T-shirt,3,46974,South
+1067,2024-08-11,C067,Simran,simran67@gmail.com,India,P199,Electronics,Tablet,5,37028,South
+1068,2024-05-05,C068,Rohit,rohit68@gmail.com,India,P144,Fashion,Jacket,1,3533,South
+1069,2024-04-20,C069,Sneha,sneha69@gmail.com,India,P135,Home,Refrigerator,2,4308,South
+1070,2024-08-14,C070,Simran,simran70@gmail.com,India,P171,Home,Refrigerator,4,42332,North
+1071,2024-06-10,C071,Simran,simran71@gmail.com,India,P133,Electronics,Tablet,1,56879,North
+1072,2024-08-12,C072,Sneha,sneha72@gmail.com,India,P170,Home,Refrigerator,4,48162,South
+1073,2024-02-13,C073,Rahul,rahul73@gmail.com,India,P125,Electronics,Tablet,2,57211,North
+1074,2024-06-12,C074,Rohit,rohit74@gmail.com,India,P154,Electronics,Tablet,4,18829,South
+1075,2024-04-17,C075,Rohit,rohit75@gmail.com,India,P128,Electronics,Laptop,2,39043,North
+1076,2024-05-13,C076,Vikas,vikas76@gmail.com,India,P112,Home,Microwave,3,43502,East
+1077,2024-04-13,C077,Sneha,sneha77@gmail.com,India,P115,Fashion,T-shirt,3,45010,East
+1078,2024-06-17,C078,Vikas,vikas78@gmail.com,India,P133,Home,Microwave,2,21410,South
+1079,2024-06-05,C079,Pooja,pooja79@gmail.com,India,P143,Fashion,T-shirt,4,4738,South
+1080,2024-01-03,C080,Neha,neha80@gmail.com,India,P117,Fashion,T-shirt,1,1336,West
+1081,2024-03-16,C081,Amit,amit81@gmail.com,India,P150,Fashion,Jacket,4,44957,South
+1082,2024-03-20,C082,Vikas,vikas82@gmail.com,India,P174,Fashion,Jeans,1,1726,East
+1083,2024-09-30,C083,Simran,simran83@gmail.com,India,P125,Electronics,Laptop,4,11614,East
+1084,2024-11-11,C084,Rahul,rahul84@gmail.com,India,P103,Electronics,Smartphone,5,34544,North
+1085,2024-10-01,C085,Simran,simran85@gmail.com,India,P113,Electronics,Tablet,2,51292,West
+1086,2024-03-22,C086,Simran,simran86@gmail.com,India,P107,Electronics,Smartphone,1,9372,North
+1087,2024-10-12,C087,Rohit,rohit87@gmail.com,India,P158,Electronics,Headphones,5,6098,North
+1088,2024-11-13,C088,Vikas,vikas88@gmail.com,India,P151,Fashion,Jacket,5,53627,West
+1089,2024-06-25,C089,Karan,karan89@gmail.com,India,P171,Electronics,Laptop,3,50132,West
+1090,2024-09-01,C090,Rohit,rohit90@gmail.com,India,P188,Home,Refrigerator,4,54725,West
+1091,2024-07-08,C091,Vikas,vikas91@gmail.com,India,P153,Fashion,T-shirt,4,15161,East
+1092,2024-03-11,C092,Karan,karan92@gmail.com,India,P167,Home,Refrigerator,5,44271,North
+1093,2024-06-15,C093,Neha,neha93@gmail.com,India,P173,Electronics,Tablet,1,41869,North
+1094,2024-09-27,C094,Rahul,rahul94@gmail.com,India,P199,Home,Refrigerator,3,14745,North
+1095,2024-07-29,C095,Karan,karan95@gmail.com,India,P153,Fashion,T-shirt,4,49248,North
+1096,2024-03-21,C096,Simran,simran96@gmail.com,India,P136,Home,Refrigerator,5,46117,East
+1097,2024-02-11,C097,Anil,anil97@gmail.com,India,P185,Home,Microwave,4,14115,West
+1098,2024-09-27,C098,Anil,anil98@gmail.com,India,P132,Electronics,Smartphone,5,16121,East
+1099,2024-02-24,C099,Neha,neha99@gmail.com,India,P178,Electronics,Tablet,4,7764,East
+1100,2024-11-19,C100,Rohit,rohit100@gmail.com,India,P155,Fashion,Jacket,4,41136,North
+1101,2024-03-13,C101,Pooja,pooja101@gmail.com,India,P123,Fashion,T-shirt,3,24018,South
+1102,2024-11-06,C102,Karan,karan102@gmail.com,India,P187,Home,Microwave,1,11792,West
+1103,2024-04-06,C103,Sneha,sneha103@gmail.com,India,P157,Fashion,Jeans,5,30913,South
+1104,2024-12-12,C104,Pooja,pooja104@gmail.com,India,P140,Fashion,Jeans,1,21626,East
+1105,2024-03-28,C105,Sneha,sneha105@gmail.com,India,P129,Fashion,Jeans,3,49496,East
+1106,2024-10-16,C106,Rohit,rohit106@gmail.com,India,P113,Electronics,Headphones,3,16001,North
+1107,2024-12-25,C107,Amit,amit107@gmail.com,India,P173,Electronics,Headphones,2,10719,North
+1108,2024-04-04,C108,Amit,amit108@gmail.com,India,P159,Electronics,Laptop,3,22410,East
+1109,2024-10-13,C109,Karan,karan109@gmail.com,India,P114,Fashion,T-shirt,5,56664,West
+1110,2024-03-06,C110,Sneha,sneha110@gmail.com,India,P121,Home,Microwave,5,12878,North
+1111,2024-04-29,C111,Sneha,sneha111@gmail.com,India,P183,Fashion,Jacket,1,15385,West
+1112,2024-08-27,C112,Vikas,vikas112@gmail.com,India,P149,Fashion,Jeans,3,29706,North
+1113,2024-10-17,C113,Vikas,vikas113@gmail.com,India,P175,Home,Refrigerator,2,45757,South
+1114,2024-02-15,C114,Sneha,sneha114@gmail.com,India,P122,Home,Refrigerator,5,34849,West
+1115,2024-05-25,C115,Rohit,rohit115@gmail.com,India,P195,Electronics,Laptop,2,33542,West
+1116,2024-03-29,C116,Sneha,sneha116@gmail.com,India,P190,Electronics,Headphones,5,28859,West
+1117,2024-05-31,C117,Anil,anil117@gmail.com,India,P132,Electronics,Laptop,2,26330,North
+1118,2024-03-02,C118,Vikas,vikas118@gmail.com,India,P169,Fashion,T-shirt,2,33700,North
+1119,2024-04-23,C119,Rohit,rohit119@gmail.com,India,P164,Electronics,Headphones,3,9756,North
+1120,2024-07-19,C120,Pooja,pooja120@gmail.com,India,P190,Home,Microwave,4,40634,South
+1121,2024-02-28,C121,Anil,anil121@gmail.com,India,P185,Electronics,Laptop,2,31038,West
+1122,2024-04-01,C122,Rohit,rohit122@gmail.com,India,P187,Electronics,Smartphone,5,46295,West
+1123,2024-02-19,C123,Rahul,rahul123@gmail.com,India,P186,Fashion,T-shirt,4,12842,North
+1124,2024-08-03,C124,Anil,anil124@gmail.com,India,P162,Home,Microwave,2,11492,North
+1125,2024-09-08,C125,Anil,anil125@gmail.com,India,P174,Fashion,Jacket,2,18181,East
+1126,2024-10-27,C126,Anil,anil126@gmail.com,India,P117,Fashion,T-shirt,5,32429,South
+1127,2024-10-12,C127,Pooja,pooja127@gmail.com,India,P118,Fashion,Jacket,3,6551,South
+1128,2024-07-21,C128,Neha,neha128@gmail.com,India,P101,Electronics,Smartphone,4,52406,East
+1129,2024-05-10,C129,Sneha,sneha129@gmail.com,India,P107,Fashion,T-shirt,3,40046,West
+1130,2024-07-08,C130,Pooja,pooja130@gmail.com,India,P180,Home,Refrigerator,3,45277,West
+1131,2024-04-29,C131,Neha,neha131@gmail.com,India,P193,Fashion,Jeans,1,22743,West
+1132,2024-10-08,C132,Anil,anil132@gmail.com,India,P152,Fashion,T-shirt,5,25309,South
+1133,2024-10-01,C133,Simran,simran133@gmail.com,India,P175,Home,Microwave,4,11215,North
+1134,2024-03-17,C134,Vikas,vikas134@gmail.com,India,P127,Home,Washing Machine,2,22782,East
+1135,2024-05-16,C135,Amit,amit135@gmail.com,India,P138,Home,Refrigerator,5,36395,South
+1136,2024-08-15,C136,Pooja,pooja136@gmail.com,India,P179,Electronics,Tablet,1,57603,East
+1137,2024-10-09,C137,Rahul,rahul137@gmail.com,India,P152,Home,Washing Machine,5,34779,East
+1138,2024-01-23,C138,Vikas,vikas138@gmail.com,India,P108,Electronics,Tablet,5,31899,West
+1139,2024-03-11,C139,Vikas,vikas139@gmail.com,India,P151,Fashion,Jeans,5,18785,East
+1140,2024-05-04,C140,Vikas,vikas140@gmail.com,India,P192,Electronics,Smartphone,2,38224,South
+1141,2024-05-06,C141,Rohit,rohit141@gmail.com,India,P109,Electronics,Laptop,4,2861,North
+1142,2024-07-11,C142,Rahul,rahul142@gmail.com,India,P188,Fashion,T-shirt,1,33552,South
+1143,2024-11-19,C143,Sneha,sneha143@gmail.com,India,P148,Electronics,Smartphone,1,42970,North
+1144,2024-10-17,C144,Karan,karan144@gmail.com,India,P143,Electronics,Tablet,1,5755,South
+1145,2024-05-05,C145,Karan,karan145@gmail.com,India,P103,Fashion,Jeans,1,29493,North
+1146,2024-07-08,C146,Karan,karan146@gmail.com,India,P171,Fashion,T-shirt,1,15589,West
+1147,2024-04-01,C147,Karan,karan147@gmail.com,India,P150,Fashion,T-shirt,5,38650,North
+1148,2024-03-31,C148,Simran,simran148@gmail.com,India,P156,Home,Washing Machine,4,24563,North
+1149,2024-03-07,C149,Vikas,vikas149@gmail.com,India,P175,Electronics,Tablet,4,1643,South
+1150,2024-05-03,C150,Anil,anil150@gmail.com,India,P131,Home,Washing Machine,2,57644,South
+1151,2024-09-04,C151,Pooja,pooja151@gmail.com,India,P171,Electronics,Headphones,2,51104,South
+1152,2024-08-15,C152,Anil,anil152@gmail.com,India,P197,Fashion,Jeans,3,22410,South
+1153,2024-08-01,C153,Karan,karan153@gmail.com,India,P100,Electronics,Tablet,5,28950,West
+1154,2024-12-30,C154,Pooja,pooja154@gmail.com,India,P166,Home,Refrigerator,4,9950,West
+1155,2024-06-05,C155,Amit,amit155@gmail.com,India,P132,Home,Refrigerator,4,20144,East
+1156,2024-07-02,C156,Karan,karan156@gmail.com,India,P102,Fashion,Jacket,2,44728,North
+1157,2024-01-14,C157,Pooja,pooja157@gmail.com,India,P176,Fashion,Jacket,3,15034,North
+1158,2024-10-14,C158,Rohit,rohit158@gmail.com,India,P156,Fashion,T-shirt,1,45817,West
+1159,2024-01-20,C159,Neha,neha159@gmail.com,India,P197,Fashion,Jeans,1,45030,West
+1160,2024-03-21,C160,Vikas,vikas160@gmail.com,India,P146,Electronics,Tablet,5,2166,East
+1161,2024-02-22,C161,Amit,amit161@gmail.com,India,P186,Electronics,Smartphone,5,12851,North
+1162,2024-07-10,C162,Vikas,vikas162@gmail.com,India,P163,Home,Microwave,3,12712,South
+1163,2024-04-19,C163,Simran,simran163@gmail.com,India,P129,Home,Microwave,1,14863,East
+1164,2024-12-31,C164,Vikas,vikas164@gmail.com,India,P160,Electronics,Laptop,3,56807,West
+1165,2024-01-18,C165,Vikas,vikas165@gmail.com,India,P175,Home,Washing Machine,3,37853,South
+1166,2024-11-14,C166,Rohit,rohit166@gmail.com,India,P127,Fashion,T-shirt,5,12607,West
+1167,2024-07-04,C167,Vikas,vikas167@gmail.com,India,P158,Electronics,Laptop,1,34568,West
+1168,2024-01-21,C168,Amit,amit168@gmail.com,India,P175,Electronics,Laptop,4,32518,West
+1169,2024-02-09,C169,Anil,anil169@gmail.com,India,P150,Home,Microwave,4,34637,West
+1170,2024-05-09,C170,Vikas,vikas170@gmail.com,India,P149,Home,Microwave,2,19611,West
+1171,2024-10-24,C171,Amit,amit171@gmail.com,India,P182,Electronics,Headphones,5,30873,East
+1172,2024-01-22,C172,Rahul,rahul172@gmail.com,India,P177,Electronics,Headphones,2,4804,North
+1173,2024-08-07,C173,Vikas,vikas173@gmail.com,India,P192,Home,Refrigerator,1,11618,East
+1174,2024-03-13,C174,Anil,anil174@gmail.com,India,P173,Electronics,Tablet,5,30694,North
+1175,2024-12-07,C175,Anil,anil175@gmail.com,India,P186,Home,Washing Machine,4,43480,South
+1176,2024-07-22,C176,Simran,simran176@gmail.com,India,P152,Fashion,T-shirt,5,4643,South
+1177,2024-05-10,C177,Neha,neha177@gmail.com,India,P109,Electronics,Laptop,3,44923,West
+1178,2024-10-05,C178,Amit,amit178@gmail.com,India,P121,Home,Washing Machine,1,7994,West
+1179,2024-04-07,C179,Pooja,pooja179@gmail.com,India,P103,Home,Microwave,4,26088,North
+1180,2024-09-01,C180,Amit,amit180@gmail.com,India,P143,Home,Microwave,3,35032,East
+1181,2024-03-14,C181,Vikas,vikas181@gmail.com,India,P113,Fashion,Jacket,4,31577,South
+1182,2024-12-25,C182,Vikas,vikas182@gmail.com,India,P141,Home,Washing Machine,2,17250,South
+1183,2024-06-20,C183,Neha,neha183@gmail.com,India,P184,Home,Microwave,5,42314,East
+1184,2024-08-27,C184,Vikas,vikas184@gmail.com,India,P187,Home,Refrigerator,2,59324,North
+1185,2024-11-26,C185,Karan,karan185@gmail.com,India,P190,Home,Washing Machine,2,3308,South
+1186,2024-07-16,C186,Vikas,vikas186@gmail.com,India,P145,Home,Microwave,1,59280,West
+1187,2024-01-15,C187,Sneha,sneha187@gmail.com,India,P194,Fashion,Jacket,4,24573,West
+1188,2024-07-26,C188,Neha,neha188@gmail.com,India,P177,Electronics,Smartphone,1,31488,South
+1189,2024-02-04,C189,Sneha,sneha189@gmail.com,India,P139,Home,Microwave,3,26868,West
+1190,2024-07-03,C190,Simran,simran190@gmail.com,India,P175,Fashion,Jacket,5,615,West
+1191,2024-12-06,C191,Anil,anil191@gmail.com,India,P178,Home,Refrigerator,5,45877,South
+1192,2024-12-04,C192,Rohit,rohit192@gmail.com,India,P122,Fashion,Jeans,4,16393,East
+1193,2024-11-25,C193,Vikas,vikas193@gmail.com,India,P193,Electronics,Smartphone,2,31848,South
+1194,2024-05-10,C194,Vikas,vikas194@gmail.com,India,P117,Fashion,Jacket,3,43610,North
+1195,2024-09-30,C195,Karan,karan195@gmail.com,India,P151,Fashion,Jeans,3,55645,West
+1196,2024-09-05,C196,Neha,neha196@gmail.com,India,P179,Electronics,Tablet,3,55837,South
+1197,2024-05-16,C197,Anil,anil197@gmail.com,India,P154,Electronics,Tablet,3,42830,North
+1198,2024-05-17,C198,Amit,amit198@gmail.com,India,P169,Electronics,Headphones,4,2650,North
+1199,2024-04-28,C199,Simran,simran199@gmail.com,India,P131,Fashion,Jacket,5,48005,West
+1200,2024-03-09,C200,Simran,simran200@gmail.com,India,P160,Fashion,T-shirt,5,48495,South
+1201,2024-06-19,C201,Anil,anil201@gmail.com,India,P147,Home,Microwave,3,50349,South
+1202,2024-07-11,C202,Rohit,rohit202@gmail.com,India,P100,Electronics,Tablet,2,39715,East
+1203,2024-11-24,C203,Karan,karan203@gmail.com,India,P143,Home,Microwave,2,53331,North
+1204,2024-12-09,C204,Rohit,rohit204@gmail.com,India,P166,Fashion,Jacket,5,30237,North
+1205,2024-04-05,C205,Sneha,sneha205@gmail.com,India,P153,Fashion,Jeans,4,13989,West
+1206,2024-09-30,C206,Pooja,pooja206@gmail.com,India,P156,Electronics,Laptop,5,30079,East
+1207,2024-10-24,C207,Sneha,sneha207@gmail.com,India,P155,Home,Microwave,2,49246,West
+1208,2024-03-29,C208,Simran,simran208@gmail.com,India,P184,Electronics,Laptop,4,9355,West
+1209,2024-07-24,C209,Vikas,vikas209@gmail.com,India,P147,Fashion,Jacket,1,16448,North
+1210,2024-01-25,C210,Rohit,rohit210@gmail.com,India,P120,Home,Microwave,5,15698,North
+1211,2024-09-04,C211,Karan,karan211@gmail.com,India,P173,Home,Refrigerator,3,38614,South
+1212,2024-12-14,C212,Vikas,vikas212@gmail.com,India,P182,Fashion,Jeans,3,30706,East
+1213,2024-06-10,C213,Anil,anil213@gmail.com,India,P106,Electronics,Tablet,5,31769,North
+1214,2024-05-30,C214,Amit,amit214@gmail.com,India,P158,Home,Refrigerator,1,25225,North
+1215,2024-07-18,C215,Anil,anil215@gmail.com,India,P138,Fashion,Jacket,2,33928,South
+1216,2024-11-25,C216,Rohit,rohit216@gmail.com,India,P129,Electronics,Laptop,5,31830,South
+1217,2024-04-19,C217,Vikas,vikas217@gmail.com,India,P170,Home,Refrigerator,5,48884,North
+1218,2024-02-04,C218,Sneha,sneha218@gmail.com,India,P199,Electronics,Headphones,4,58175,North
+1219,2024-11-19,C219,Pooja,pooja219@gmail.com,India,P116,Electronics,Laptop,5,1091,East
+1220,2024-12-31,C220,Karan,karan220@gmail.com,India,P130,Fashion,Jacket,1,3135,East
+1221,2024-07-04,C221,Pooja,pooja221@gmail.com,India,P143,Fashion,Jeans,3,37020,South
+1222,2024-06-08,C222,Sneha,sneha222@gmail.com,India,P145,Home,Refrigerator,2,55192,South
+1223,2024-02-27,C223,Amit,amit223@gmail.com,India,P161,Home,Refrigerator,4,47631,East
+1224,2024-10-03,C224,Rahul,rahul224@gmail.com,India,P130,Home,Washing Machine,3,14694,West
+1225,2024-08-02,C225,Simran,simran225@gmail.com,India,P172,Home,Refrigerator,2,32058,North
+1226,2024-02-26,C226,Anil,anil226@gmail.com,India,P127,Fashion,Jacket,2,45716,North
+1227,2024-05-11,C227,Pooja,pooja227@gmail.com,India,P149,Home,Washing Machine,4,46749,East
+1228,2024-06-10,C228,Vikas,vikas228@gmail.com,India,P193,Fashion,Jacket,2,24171,East
+1229,2024-06-03,C229,Anil,anil229@gmail.com,India,P159,Electronics,Laptop,5,14660,South
+1230,2024-01-02,C230,Rahul,rahul230@gmail.com,India,P185,Electronics,Laptop,2,59962,North
+1231,2024-08-17,C231,Neha,neha231@gmail.com,India,P114,Home,Washing Machine,1,18296,East
+1232,2024-08-31,C232,Rohit,rohit232@gmail.com,India,P171,Electronics,Smartphone,3,8198,North
+1233,2024-04-22,C233,Rahul,rahul233@gmail.com,India,P135,Electronics,Laptop,4,53791,East
+1234,2024-01-09,C234,Karan,karan234@gmail.com,India,P152,Electronics,Laptop,4,1797,North
+1235,2024-01-26,C235,Anil,anil235@gmail.com,India,P189,Home,Microwave,1,27094,South
+1236,2024-04-15,C236,Rahul,rahul236@gmail.com,India,P197,Electronics,Laptop,2,39680,North
+1237,2024-03-01,C237,Simran,simran237@gmail.com,India,P143,Home,Washing Machine,5,34884,North
+1238,2024-01-18,C238,Amit,amit238@gmail.com,India,P169,Electronics,Headphones,1,7805,North
+1239,2024-08-14,C239,Rahul,rahul239@gmail.com,India,P145,Home,Washing Machine,3,9660,East
+1240,2024-02-23,C240,Simran,simran240@gmail.com,India,P128,Electronics,Headphones,2,9825,North
+1241,2024-06-04,C241,Rahul,rahul241@gmail.com,India,P168,Home,Refrigerator,2,45636,East
+1242,2024-10-05,C242,Simran,simran242@gmail.com,India,P130,Fashion,Jacket,3,53269,East
+1243,2024-09-14,C243,Neha,neha243@gmail.com,India,P122,Home,Refrigerator,3,31192,North
+1244,2024-07-18,C244,Sneha,sneha244@gmail.com,India,P105,Home,Refrigerator,5,33120,South
+1245,2024-03-25,C245,Karan,karan245@gmail.com,India,P190,Fashion,Jeans,3,48217,South
+1246,2024-03-01,C246,Pooja,pooja246@gmail.com,India,P137,Electronics,Headphones,3,59669,West
+1247,2024-12-11,C247,Vikas,vikas247@gmail.com,India,P194,Electronics,Headphones,3,58621,East
+1248,2024-11-25,C248,Pooja,pooja248@gmail.com,India,P135,Home,Washing Machine,4,44409,South
+1249,2024-01-23,C249,Simran,simran249@gmail.com,India,P157,Home,Washing Machine,1,27527,South
+1250,2024-09-08,C250,Sneha,sneha250@gmail.com,India,P177,Fashion,T-shirt,3,18625,East
+1251,2024-10-29,C251,Amit,amit251@gmail.com,India,P108,Home,Microwave,3,54802,North
+1252,2024-10-31,C252,Vikas,vikas252@gmail.com,India,P195,Fashion,Jeans,1,57516,West
+1253,2024-01-12,C253,Vikas,vikas253@gmail.com,India,P110,Home,Microwave,5,27378,West
+1254,2024-10-20,C254,Karan,karan254@gmail.com,India,P197,Electronics,Laptop,5,28830,West
+1255,2024-03-12,C255,Amit,amit255@gmail.com,India,P154,Fashion,Jacket,4,46341,North
+1256,2024-09-18,C256,Rohit,rohit256@gmail.com,India,P127,Fashion,Jacket,5,12716,East
+1257,2024-05-13,C257,Neha,neha257@gmail.com,India,P148,Fashion,Jeans,5,58173,West
+1258,2024-11-07,C258,Vikas,vikas258@gmail.com,India,P156,Home,Washing Machine,1,9934,North
+1259,2024-11-14,C259,Neha,neha259@gmail.com,India,P187,Electronics,Headphones,4,52646,South
+1260,2024-10-31,C260,Sneha,sneha260@gmail.com,India,P178,Home,Washing Machine,4,8256,West
+1261,2024-10-19,C261,Sneha,sneha261@gmail.com,India,P187,Fashion,Jacket,3,16552,North
+1262,2024-12-24,C262,Simran,simran262@gmail.com,India,P168,Home,Washing Machine,5,25320,West
+1263,2024-05-21,C263,Sneha,sneha263@gmail.com,India,P128,Fashion,Jacket,5,28775,South
+1264,2024-04-25,C264,Vikas,vikas264@gmail.com,India,P168,Fashion,Jacket,2,46607,East
+1265,2024-03-07,C265,Vikas,vikas265@gmail.com,India,P130,Home,Washing Machine,2,26137,South
+1266,2024-12-07,C266,Rohit,rohit266@gmail.com,India,P169,Fashion,T-shirt,2,46071,North
+1267,2024-08-26,C267,Sneha,sneha267@gmail.com,India,P117,Fashion,Jeans,4,33679,West
+1268,2024-04-29,C268,Simran,simran268@gmail.com,India,P177,Electronics,Smartphone,4,27240,West
+1269,2024-02-17,C269,Karan,karan269@gmail.com,India,P175,Home,Washing Machine,2,4710,North
+1270,2024-03-06,C270,Anil,anil270@gmail.com,India,P103,Electronics,Smartphone,1,14668,North
+1271,2024-08-12,C271,Anil,anil271@gmail.com,India,P123,Home,Microwave,4,49986,East
+1272,2024-07-10,C272,Sneha,sneha272@gmail.com,India,P194,Home,Refrigerator,3,58211,East
+1273,2024-04-01,C273,Neha,neha273@gmail.com,India,P115,Home,Microwave,4,45253,West
+1274,2024-04-26,C274,Neha,neha274@gmail.com,India,P158,Home,Washing Machine,3,6654,South
+1275,2024-07-16,C275,Pooja,pooja275@gmail.com,India,P104,Electronics,Laptop,1,24723,South
+1276,2024-01-07,C276,Rahul,rahul276@gmail.com,India,P122,Fashion,T-shirt,5,11940,North
+1277,2024-02-29,C277,Pooja,pooja277@gmail.com,India,P167,Fashion,Jeans,2,45704,West
+1278,2024-06-25,C278,Anil,anil278@gmail.com,India,P181,Electronics,Headphones,2,49059,East
+1279,2024-11-24,C279,Sneha,sneha279@gmail.com,India,P183,Home,Refrigerator,1,30182,North
+1280,2024-11-05,C280,Vikas,vikas280@gmail.com,India,P168,Fashion,T-shirt,3,50910,South
+1281,2024-09-23,C281,Simran,simran281@gmail.com,India,P167,Home,Refrigerator,2,22621,West
+1282,2024-05-17,C282,Sneha,sneha282@gmail.com,India,P121,Home,Washing Machine,3,21644,South
+1283,2024-07-22,C283,Simran,simran283@gmail.com,India,P195,Fashion,T-shirt,5,58127,North
+1284,2024-04-22,C284,Simran,simran284@gmail.com,India,P131,Fashion,Jacket,1,22318,West
+1285,2024-07-21,C285,Vikas,vikas285@gmail.com,India,P100,Fashion,Jeans,2,5875,South
+1286,2024-03-25,C286,Simran,simran286@gmail.com,India,P136,Fashion,Jeans,4,58568,South
+1287,2024-12-24,C287,Amit,amit287@gmail.com,India,P194,Electronics,Headphones,2,18012,West
+1288,2024-06-23,C288,Anil,anil288@gmail.com,India,P126,Fashion,Jacket,5,54129,West
+1289,2024-06-18,C289,Simran,simran289@gmail.com,India,P114,Home,Microwave,3,49025,West
+1290,2024-06-08,C290,Rohit,rohit290@gmail.com,India,P138,Home,Washing Machine,2,29600,South
+1291,2024-08-15,C291,Amit,amit291@gmail.com,India,P117,Fashion,T-shirt,2,14627,North
+1292,2024-09-21,C292,Amit,amit292@gmail.com,India,P124,Fashion,Jeans,3,36534,North
+1293,2024-03-19,C293,Karan,karan293@gmail.com,India,P182,Electronics,Tablet,2,31295,East
+1294,2024-03-05,C294,Sneha,sneha294@gmail.com,India,P116,Fashion,T-shirt,1,40873,South
+1295,2024-11-19,C295,Amit,amit295@gmail.com,India,P196,Electronics,Smartphone,5,52318,West
+1296,2024-06-15,C296,Karan,karan296@gmail.com,India,P156,Fashion,T-shirt,1,44534,South
+1297,2024-08-16,C297,Simran,simran297@gmail.com,India,P153,Electronics,Smartphone,3,53396,East
+1298,2024-04-08,C298,Vikas,vikas298@gmail.com,India,P199,Electronics,Headphones,1,19920,North
+1299,2024-02-16,C299,Neha,neha299@gmail.com,India,P103,Fashion,Jacket,5,56177,South
+1300,2024-06-16,C300,Vikas,vikas300@gmail.com,India,P198,Fashion,Jeans,1,8006,North
+1301,2024-06-13,C301,Rohit,rohit301@gmail.com,India,P183,Home,Washing Machine,4,20255,East
+1302,2024-06-28,C302,Karan,karan302@gmail.com,India,P115,Fashion,Jeans,5,48998,North
+1303,2024-03-15,C303,Sneha,sneha303@gmail.com,India,P174,Home,Microwave,3,51573,North
+1304,2024-01-15,C304,Pooja,pooja304@gmail.com,India,P105,Electronics,Laptop,1,44214,South
+1305,2024-12-20,C305,Sneha,sneha305@gmail.com,India,P158,Electronics,Headphones,2,49574,West
+1306,2024-09-12,C306,Rohit,rohit306@gmail.com,India,P188,Home,Refrigerator,4,11193,West
+1307,2024-11-14,C307,Pooja,pooja307@gmail.com,India,P163,Fashion,Jeans,5,20341,South
+1308,2024-10-07,C308,Karan,karan308@gmail.com,India,P134,Electronics,Smartphone,1,47371,West
+1309,2024-01-06,C309,Rohit,rohit309@gmail.com,India,P156,Fashion,Jeans,4,35930,South
+1310,2024-07-20,C310,Amit,amit310@gmail.com,India,P116,Electronics,Smartphone,4,4366,South
+1311,2024-04-21,C311,Rahul,rahul311@gmail.com,India,P168,Home,Refrigerator,5,52123,North
+1312,2024-11-28,C312,Karan,karan312@gmail.com,India,P105,Home,Washing Machine,4,31643,West
+1313,2024-04-20,C313,Anil,anil313@gmail.com,India,P123,Electronics,Tablet,1,38480,East
+1314,2024-07-29,C314,Rahul,rahul314@gmail.com,India,P178,Electronics,Headphones,4,18296,North
+1315,2024-10-13,C315,Rohit,rohit315@gmail.com,India,P143,Electronics,Headphones,5,46448,North
+1316,2024-06-11,C316,Sneha,sneha316@gmail.com,India,P106,Electronics,Tablet,2,39532,North
+1317,2024-09-18,C317,Neha,neha317@gmail.com,India,P174,Fashion,Jacket,5,15390,North
+1318,2024-07-06,C318,Amit,amit318@gmail.com,India,P109,Home,Microwave,4,20475,North
+1319,2024-07-23,C319,Neha,neha319@gmail.com,India,P179,Fashion,T-shirt,2,29697,South
+1320,2024-06-12,C320,Simran,simran320@gmail.com,India,P160,Electronics,Smartphone,3,43274,South
+1321,2024-08-18,C321,Rahul,rahul321@gmail.com,India,P183,Fashion,T-shirt,5,55649,North
+1322,2024-07-20,C322,Pooja,pooja322@gmail.com,India,P122,Electronics,Smartphone,2,58498,North
+1323,2024-05-05,C323,Rohit,rohit323@gmail.com,India,P124,Electronics,Laptop,5,15567,North
+1324,2024-05-08,C324,Karan,karan324@gmail.com,India,P157,Fashion,Jacket,5,30311,East
+1325,2024-10-06,C325,Rahul,rahul325@gmail.com,India,P115,Fashion,Jeans,3,12270,South
+1326,2024-01-23,C326,Simran,simran326@gmail.com,India,P189,Home,Refrigerator,2,24667,East
+1327,2024-11-11,C327,Pooja,pooja327@gmail.com,India,P196,Electronics,Tablet,2,53371,West
+1328,2024-10-04,C328,Simran,simran328@gmail.com,India,P108,Home,Washing Machine,4,18857,South
+1329,2024-03-21,C329,Rohit,rohit329@gmail.com,India,P198,Home,Microwave,4,19246,West
+1330,2024-03-02,C330,Neha,neha330@gmail.com,India,P171,Home,Refrigerator,3,39163,West
+1331,2024-01-20,C331,Rohit,rohit331@gmail.com,India,P176,Home,Microwave,3,58785,South
+1332,2024-04-08,C332,Amit,amit332@gmail.com,India,P148,Fashion,Jeans,2,11991,East
+1333,2024-07-13,C333,Anil,anil333@gmail.com,India,P131,Fashion,Jeans,3,59762,East
+1334,2024-07-30,C334,Anil,anil334@gmail.com,India,P160,Fashion,T-shirt,3,50275,North
+1335,2024-01-25,C335,Karan,karan335@gmail.com,India,P114,Home,Microwave,4,21831,North
+1336,2024-03-22,C336,Simran,simran336@gmail.com,India,P127,Fashion,Jeans,2,48379,North
+1337,2024-11-18,C337,Rohit,rohit337@gmail.com,India,P121,Electronics,Tablet,2,23260,East
+1338,2024-05-13,C338,Amit,amit338@gmail.com,India,P137,Fashion,T-shirt,5,39841,South
+1339,2024-08-27,C339,Karan,karan339@gmail.com,India,P166,Fashion,T-shirt,4,32523,East
+1340,2024-09-10,C340,Rohit,rohit340@gmail.com,India,P163,Home,Microwave,2,57161,West
+1341,2024-08-24,C341,Rahul,rahul341@gmail.com,India,P112,Home,Microwave,1,40242,East
+1342,2024-03-25,C342,Neha,neha342@gmail.com,India,P130,Home,Washing Machine,5,24755,East
+1343,2024-07-13,C343,Anil,anil343@gmail.com,India,P104,Fashion,Jeans,3,28440,West
+1344,2024-04-28,C344,Amit,amit344@gmail.com,India,P173,Home,Microwave,4,22764,North
+1345,2024-10-29,C345,Karan,karan345@gmail.com,India,P188,Fashion,Jacket,4,30164,South
+1346,2024-03-14,C346,Sneha,sneha346@gmail.com,India,P143,Electronics,Laptop,3,40832,East
+1347,2024-07-04,C347,Simran,simran347@gmail.com,India,P159,Electronics,Smartphone,3,22421,East
+1348,2024-04-25,C348,Simran,simran348@gmail.com,India,P174,Home,Refrigerator,2,2587,East
+1349,2024-11-14,C349,Rohit,rohit349@gmail.com,India,P153,Home,Refrigerator,1,48359,West
+1350,2024-05-25,C350,Rohit,rohit350@gmail.com,India,P131,Electronics,Headphones,1,28027,West
+1351,2024-09-13,C351,Sneha,sneha351@gmail.com,India,P126,Home,Washing Machine,4,27534,South
+1352,2024-08-25,C352,Neha,neha352@gmail.com,India,P105,Fashion,T-shirt,3,45090,East
+1353,2024-06-26,C353,Vikas,vikas353@gmail.com,India,P133,Fashion,Jeans,3,11542,North
+1354,2024-10-18,C354,Neha,neha354@gmail.com,India,P164,Home,Washing Machine,2,18164,North
+1355,2024-06-15,C355,Anil,anil355@gmail.com,India,P192,Electronics,Tablet,5,17642,West
+1356,2024-11-16,C356,Rohit,rohit356@gmail.com,India,P155,Electronics,Smartphone,4,35873,North
+1357,2024-09-20,C357,Vikas,vikas357@gmail.com,India,P142,Fashion,T-shirt,1,14903,North
+1358,2024-04-30,C358,Amit,amit358@gmail.com,India,P163,Home,Microwave,5,7750,South
+1359,2024-11-02,C359,Neha,neha359@gmail.com,India,P160,Electronics,Tablet,4,14579,East
+1360,2024-08-13,C360,Karan,karan360@gmail.com,India,P122,Home,Washing Machine,3,44599,South
+1361,2024-10-16,C361,Pooja,pooja361@gmail.com,India,P178,Electronics,Tablet,4,32252,East
+1362,2024-12-15,C362,Karan,karan362@gmail.com,India,P149,Home,Microwave,4,44252,North
+1363,2024-06-22,C363,Sneha,sneha363@gmail.com,India,P193,Fashion,Jacket,3,58682,South
+1364,2024-05-14,C364,Pooja,pooja364@gmail.com,India,P169,Fashion,Jeans,1,17973,East
+1365,2024-02-14,C365,Karan,karan365@gmail.com,India,P146,Home,Microwave,3,22022,South
+1366,2024-08-28,C366,Vikas,vikas366@gmail.com,India,P157,Electronics,Tablet,4,46495,East
+1367,2024-01-01,C367,Simran,simran367@gmail.com,India,P147,Electronics,Headphones,2,46940,West
+1368,2024-07-22,C368,Amit,amit368@gmail.com,India,P198,Electronics,Smartphone,4,13539,West
+1369,2024-09-18,C369,Anil,anil369@gmail.com,India,P111,Electronics,Tablet,4,57025,West
+1370,2024-10-07,C370,Rohit,rohit370@gmail.com,India,P185,Electronics,Tablet,2,3341,North
+1371,2024-08-27,C371,Simran,simran371@gmail.com,India,P198,Electronics,Tablet,5,58297,North
+1372,2024-06-04,C372,Sneha,sneha372@gmail.com,India,P151,Home,Microwave,5,45801,South
+1373,2024-06-09,C373,Anil,anil373@gmail.com,India,P110,Electronics,Smartphone,4,22338,West
+1374,2024-07-12,C374,Sneha,sneha374@gmail.com,India,P186,Electronics,Laptop,2,23009,North
+1375,2024-10-26,C375,Amit,amit375@gmail.com,India,P117,Electronics,Smartphone,1,51195,West
+1376,2024-10-10,C376,Amit,amit376@gmail.com,India,P179,Home,Refrigerator,4,54975,South
+1377,2024-11-03,C377,Simran,simran377@gmail.com,India,P112,Fashion,T-shirt,4,15518,South
+1378,2024-12-18,C378,Vikas,vikas378@gmail.com,India,P186,Electronics,Smartphone,1,24863,South
+1379,2024-05-01,C379,Neha,neha379@gmail.com,India,P143,Home,Refrigerator,3,31354,West
+1380,2024-02-28,C380,Sneha,sneha380@gmail.com,India,P166,Electronics,Headphones,2,44128,North
+1381,2024-09-20,C381,Amit,amit381@gmail.com,India,P126,Home,Refrigerator,5,34436,South
+1382,2024-12-09,C382,Neha,neha382@gmail.com,India,P183,Fashion,T-shirt,1,30059,East
+1383,2024-09-20,C383,Rohit,rohit383@gmail.com,India,P157,Fashion,Jacket,3,10432,South
+1384,2024-08-06,C384,Rohit,rohit384@gmail.com,India,P123,Home,Microwave,2,59851,North
+1385,2024-06-27,C385,Pooja,pooja385@gmail.com,India,P176,Fashion,T-shirt,1,14623,North
+1386,2024-02-23,C386,Karan,karan386@gmail.com,India,P154,Home,Microwave,2,37003,North
+1387,2024-12-09,C387,Vikas,vikas387@gmail.com,India,P153,Fashion,Jeans,3,15086,South
+1388,2024-04-21,C388,Pooja,pooja388@gmail.com,India,P184,Fashion,Jeans,3,58463,North
+1389,2024-12-29,C389,Anil,anil389@gmail.com,India,P138,Fashion,Jacket,4,32218,North
+1390,2024-10-18,C390,Amit,amit390@gmail.com,India,P115,Electronics,Tablet,2,54568,South
+1391,2024-08-28,C391,Pooja,pooja391@gmail.com,India,P124,Fashion,Jacket,2,49070,South
+1392,2024-10-31,C392,Karan,karan392@gmail.com,India,P100,Home,Microwave,3,39760,North
+1393,2024-06-22,C393,Pooja,pooja393@gmail.com,India,P145,Home,Washing Machine,4,55626,South
+1394,2024-10-05,C394,Pooja,pooja394@gmail.com,India,P183,Home,Microwave,5,58548,West
+1395,2024-08-21,C395,Karan,karan395@gmail.com,India,P169,Home,Washing Machine,1,24400,West
+1396,2024-06-11,C396,Rahul,rahul396@gmail.com,India,P191,Home,Refrigerator,4,55684,East
+1397,2024-06-20,C397,Rohit,rohit397@gmail.com,India,P130,Electronics,Headphones,3,25899,South
+1398,2024-10-29,C398,Neha,neha398@gmail.com,India,P123,Home,Washing Machine,5,49612,West
+1399,2024-11-05,C399,Anil,anil399@gmail.com,India,P102,Electronics,Laptop,2,56569,South
+1400,2024-03-26,C400,Rohit,rohit400@gmail.com,India,P182,Fashion,Jacket,4,28088,West
+1401,2024-05-25,C401,Rohit,rohit401@gmail.com,India,P101,Fashion,Jacket,2,39502,North
+1402,2024-11-02,C402,Amit,amit402@gmail.com,India,P118,Fashion,Jacket,1,52885,West
+1403,2024-10-02,C403,Karan,karan403@gmail.com,India,P194,Fashion,Jacket,5,20274,South
+1404,2024-06-20,C404,Rohit,rohit404@gmail.com,India,P108,Home,Refrigerator,3,51291,West
+1405,2024-06-05,C405,Rahul,rahul405@gmail.com,India,P195,Home,Microwave,4,38050,East
+1406,2024-06-15,C406,Neha,neha406@gmail.com,India,P149,Home,Microwave,5,11389,West
+1407,2024-09-27,C407,Sneha,sneha407@gmail.com,India,P147,Home,Refrigerator,4,21757,North
+1408,2024-05-26,C408,Neha,neha408@gmail.com,India,P145,Home,Refrigerator,5,58877,North
+1409,2024-06-27,C409,Rohit,rohit409@gmail.com,India,P124,Electronics,Smartphone,2,40309,South
+1410,2024-04-19,C410,Anil,anil410@gmail.com,India,P183,Fashion,Jacket,2,24954,North
+1411,2024-03-10,C411,Neha,neha411@gmail.com,India,P140,Fashion,T-shirt,5,6285,East
+1412,2024-10-21,C412,Anil,anil412@gmail.com,India,P158,Home,Microwave,5,19146,West
+1413,2024-06-15,C413,Simran,simran413@gmail.com,India,P110,Home,Microwave,4,23989,West
+1414,2024-05-01,C414,Rahul,rahul414@gmail.com,India,P117,Electronics,Headphones,2,52445,North
+1415,2024-04-12,C415,Karan,karan415@gmail.com,India,P186,Home,Microwave,3,37712,West
+1416,2024-09-26,C416,Simran,simran416@gmail.com,India,P145,Electronics,Tablet,1,28675,North
+1417,2024-03-31,C417,Rohit,rohit417@gmail.com,India,P126,Electronics,Headphones,2,10049,South
+1418,2024-03-09,C418,Pooja,pooja418@gmail.com,India,P170,Electronics,Headphones,3,54930,South
+1419,2024-11-30,C419,Pooja,pooja419@gmail.com,India,P150,Electronics,Tablet,4,13916,South
+1420,2024-02-10,C420,Vikas,vikas420@gmail.com,India,P117,Fashion,Jacket,2,59620,North
+1421,2024-10-24,C421,Rahul,rahul421@gmail.com,India,P175,Electronics,Smartphone,3,4814,East
+1422,2024-11-26,C422,Karan,karan422@gmail.com,India,P191,Home,Refrigerator,1,45178,East
+1423,2024-04-07,C423,Vikas,vikas423@gmail.com,India,P185,Electronics,Headphones,2,22460,North
+1424,2024-02-28,C424,Anil,anil424@gmail.com,India,P196,Electronics,Tablet,2,9538,North
+1425,2024-03-31,C425,Neha,neha425@gmail.com,India,P196,Home,Washing Machine,5,49380,South
+1426,2024-10-25,C426,Karan,karan426@gmail.com,India,P156,Fashion,T-shirt,3,30158,West
+1427,2024-07-20,C427,Rahul,rahul427@gmail.com,India,P154,Electronics,Headphones,5,1725,East
+1428,2024-05-23,C428,Rahul,rahul428@gmail.com,India,P129,Fashion,Jacket,5,59807,West
+1429,2024-12-22,C429,Amit,amit429@gmail.com,India,P186,Fashion,Jeans,1,33135,North
+1430,2024-12-15,C430,Vikas,vikas430@gmail.com,India,P185,Home,Microwave,1,3410,East
+1431,2024-05-01,C431,Amit,amit431@gmail.com,India,P175,Electronics,Tablet,4,1794,West
+1432,2024-08-31,C432,Vikas,vikas432@gmail.com,India,P123,Electronics,Laptop,1,41316,North
+1433,2024-05-04,C433,Karan,karan433@gmail.com,India,P130,Fashion,Jacket,2,14939,North
+1434,2024-05-30,C434,Simran,simran434@gmail.com,India,P172,Electronics,Smartphone,1,33925,West
+1435,2024-08-05,C435,Neha,neha435@gmail.com,India,P143,Home,Refrigerator,4,22361,West
+1436,2024-10-21,C436,Rohit,rohit436@gmail.com,India,P153,Electronics,Tablet,3,31691,North
+1437,2024-07-13,C437,Vikas,vikas437@gmail.com,India,P125,Fashion,Jeans,1,38059,South
+1438,2024-07-19,C438,Anil,anil438@gmail.com,India,P159,Fashion,T-shirt,4,9309,North
+1439,2024-03-29,C439,Sneha,sneha439@gmail.com,India,P108,Electronics,Tablet,5,51606,East
+1440,2024-10-20,C440,Anil,anil440@gmail.com,India,P142,Fashion,Jacket,5,58947,North
+1441,2024-10-01,C441,Vikas,vikas441@gmail.com,India,P158,Electronics,Laptop,2,43861,South
+1442,2024-05-30,C442,Sneha,sneha442@gmail.com,India,P119,Electronics,Tablet,2,36030,North
+1443,2024-01-24,C443,Anil,anil443@gmail.com,India,P197,Electronics,Laptop,2,3143,West
+1444,2024-04-28,C444,Simran,simran444@gmail.com,India,P105,Fashion,Jacket,3,8523,West
+1445,2024-09-22,C445,Neha,neha445@gmail.com,India,P167,Home,Washing Machine,5,50316,North
+1446,2024-08-09,C446,Rohit,rohit446@gmail.com,India,P152,Home,Refrigerator,3,17075,West
+1447,2024-09-18,C447,Simran,simran447@gmail.com,India,P111,Home,Refrigerator,4,19160,West
+1448,2024-11-05,C448,Pooja,pooja448@gmail.com,India,P123,Home,Microwave,4,40331,North
+1449,2024-10-06,C449,Rohit,rohit449@gmail.com,India,P113,Electronics,Tablet,4,20429,South
+1450,2024-06-08,C450,Vikas,vikas450@gmail.com,India,P166,Electronics,Smartphone,4,4650,South
+1451,2024-11-11,C451,Rahul,rahul451@gmail.com,India,P111,Home,Washing Machine,1,54411,East
+1452,2024-04-05,C452,Sneha,sneha452@gmail.com,India,P115,Fashion,T-shirt,3,54772,West
+1453,2024-02-07,C453,Neha,neha453@gmail.com,India,P195,Electronics,Tablet,1,6186,East
+1454,2024-05-27,C454,Rahul,rahul454@gmail.com,India,P149,Home,Microwave,5,43063,North
+1455,2024-07-28,C455,Vikas,vikas455@gmail.com,India,P117,Home,Microwave,1,2457,West
+1456,2024-04-07,C456,Simran,simran456@gmail.com,India,P170,Home,Refrigerator,5,41623,South
+1457,2024-01-22,C457,Pooja,pooja457@gmail.com,India,P157,Electronics,Headphones,4,59526,South
+1458,2024-12-20,C458,Sneha,sneha458@gmail.com,India,P177,Fashion,Jeans,1,30233,East
+1459,2024-09-01,C459,Vikas,vikas459@gmail.com,India,P168,Electronics,Laptop,1,45038,North
+1460,2024-10-18,C460,Rahul,rahul460@gmail.com,India,P176,Fashion,T-shirt,4,10730,East
+1461,2024-10-08,C461,Neha,neha461@gmail.com,India,P194,Fashion,T-shirt,5,37047,West
+1462,2024-10-11,C462,Vikas,vikas462@gmail.com,India,P107,Electronics,Smartphone,2,21882,East
+1463,2024-10-01,C463,Amit,amit463@gmail.com,India,P131,Fashion,Jacket,5,35977,West
+1464,2024-08-23,C464,Vikas,vikas464@gmail.com,India,P172,Electronics,Laptop,2,30237,East
+1465,2024-05-01,C465,Pooja,pooja465@gmail.com,India,P186,Home,Microwave,1,16933,South
+1466,2024-05-30,C466,Rohit,rohit466@gmail.com,India,P135,Home,Washing Machine,4,1871,South
+1467,2024-04-30,C467,Amit,amit467@gmail.com,India,P125,Home,Microwave,3,4971,West
+1468,2024-08-15,C468,Rahul,rahul468@gmail.com,India,P104,Home,Refrigerator,3,39011,North
+1469,2024-09-20,C469,Sneha,sneha469@gmail.com,India,P117,Fashion,T-shirt,1,47462,West
+1470,2024-11-22,C470,Sneha,sneha470@gmail.com,India,P176,Fashion,T-shirt,4,58899,West
+1471,2024-10-07,C471,Rohit,rohit471@gmail.com,India,P116,Electronics,Smartphone,3,39443,West
+1472,2024-01-10,C472,Amit,amit472@gmail.com,India,P175,Electronics,Laptop,1,11053,South
+1473,2024-05-09,C473,Neha,neha473@gmail.com,India,P178,Electronics,Tablet,5,10965,East
+1474,2024-11-29,C474,Vikas,vikas474@gmail.com,India,P195,Fashion,Jeans,3,38523,North
+1475,2024-03-29,C475,Rahul,rahul475@gmail.com,India,P139,Home,Microwave,4,33059,East
+1476,2024-10-07,C476,Simran,simran476@gmail.com,India,P104,Home,Microwave,1,9488,North
+1477,2024-03-05,C477,Sneha,sneha477@gmail.com,India,P153,Electronics,Laptop,4,11730,East
+1478,2024-07-27,C478,Pooja,pooja478@gmail.com,India,P182,Home,Washing Machine,2,32584,North
+1479,2024-12-20,C479,Sneha,sneha479@gmail.com,India,P197,Home,Refrigerator,4,7934,North
+1480,2024-02-19,C480,Rohit,rohit480@gmail.com,India,P197,Electronics,Laptop,4,11152,East
+1481,2024-08-11,C481,Pooja,pooja481@gmail.com,India,P169,Fashion,Jeans,3,59085,East
+1482,2024-03-27,C482,Amit,amit482@gmail.com,India,P113,Home,Washing Machine,2,45740,South
+1483,2024-08-13,C483,Amit,amit483@gmail.com,India,P115,Electronics,Laptop,1,36646,West
+1484,2024-10-29,C484,Amit,amit484@gmail.com,India,P112,Electronics,Laptop,3,23714,South
+1485,2024-05-30,C485,Neha,neha485@gmail.com,India,P196,Electronics,Headphones,4,24915,West
+1486,2024-02-12,C486,Pooja,pooja486@gmail.com,India,P194,Fashion,Jeans,4,28468,East
+1487,2024-10-12,C487,Rohit,rohit487@gmail.com,India,P118,Fashion,T-shirt,4,40786,West
+1488,2024-02-25,C488,Simran,simran488@gmail.com,India,P120,Fashion,Jacket,1,9096,West
+1489,2024-05-01,C489,Simran,simran489@gmail.com,India,P135,Electronics,Laptop,4,13896,West
+1490,2024-12-24,C490,Simran,simran490@gmail.com,India,P119,Fashion,T-shirt,4,7986,East
+1491,2024-12-11,C491,Vikas,vikas491@gmail.com,India,P172,Fashion,Jacket,5,52539,South
+1492,2024-07-27,C492,Anil,anil492@gmail.com,India,P109,Home,Washing Machine,1,7280,South
+1493,2024-01-15,C493,Neha,neha493@gmail.com,India,P164,Fashion,Jacket,1,28510,South
+1494,2024-10-24,C494,Vikas,vikas494@gmail.com,India,P188,Electronics,Tablet,4,1400,East
+1495,2024-02-14,C495,Anil,anil495@gmail.com,India,P117,Fashion,Jacket,5,48888,West
+1496,2024-01-24,C496,Vikas,vikas496@gmail.com,India,P159,Fashion,Jeans,5,1565,East
+1497,2024-06-24,C497,Rahul,rahul497@gmail.com,India,P151,Home,Microwave,2,50896,South
+1498,2024-08-30,C498,Simran,simran498@gmail.com,India,P109,Home,Washing Machine,1,24388,East
+1499,2024-04-10,C499,Rohit,rohit499@gmail.com,India,P147,Home,Microwave,5,40616,East
+1500,2024-01-24,C500,Rahul,rahul500@gmail.com,India,P103,Home,Washing Machine,3,21380,West
